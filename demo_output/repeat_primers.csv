@@ -1,0 +1,5 @@
+Locus,Motif,Type,Fwd_Primer,Fwd_Seq,Fwd_Tm,Fwd_GC,Rev_Primer,Rev_Seq,Rev_Tm,Rev_GC,Expected_Size_bp,Size_Range_±2_copies,Tm_Diff,Heterodimer_Tm,QC
+Tb_microsat_locus1:120-148,(AC)x14,dinucleotide,Tb_microsat_locus1_ACx14_F1,GGCTTGAACCTGCAACTTGG,60.0,55.0,Tb_microsat_locus1_ACx14_R1,CGTACGTACGCTTAAGCCGA,60.2,55.0,230,226–234,0.2,-6.9,PASS
+Tb_microsat_locus1:120-148,(AC)x14,dinucleotide,Tb_microsat_locus1_ACx14_F2,AGCAATTGCAATCCGGATGC,59.9,50.0,Tb_microsat_locus1_ACx14_R2,CGTACGTACGCTTAAGCCGA,60.2,55.0,203,199–207,0.3,-15.7,PASS
+Ld_MLMT_locus:120-150,(TG)x15,dinucleotide,Ld_MLMT_locus_TGx15_F1,CGATCAATCGGCTCAATCGA,58.2,50.0,Ld_MLMT_locus_TGx15_R1,CGATGCATTGATCGATCGATTGA,59.6,43.5,169,165–173,1.4,22.7,PASS
+Ld_MLMT_locus:120-150,(TG)x15,dinucleotide,Ld_MLMT_locus_TGx15_F2,CGATCAATCGGCTCAATCGA,58.2,50.0,Ld_MLMT_locus_TGx15_R2,CGATGCATTGATCGATCGATTG,58.3,45.5,169,165–173,0.1,22.4,PASS

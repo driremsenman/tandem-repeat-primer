@@ -1,0 +1,6 @@
+Sequence,Start,End,Motif,Motif_Size,Type,Copies,Repeat_Length_bp,GC_%,Score,Good_Marker
+Tb_microsat_locus1,120,148,AC,2,dinucleotide,14,28,50.0,168.0,Yes
+Pf_microsat_AT,120,150,AT,2,dinucleotide,15,30,0.0,178.0,Yes
+Ld_MLMT_locus,120,150,TG,2,dinucleotide,15,30,50.0,178.0,Yes
+Sa_spa_repeat,120,168,AAGCCC,6,hexanucleotide,8,48,66.7,88.0,Yes
+Cp_GP60_repeat,120,156,TCA,3,trinucleotide,12,36,33.3,148.0,Yes
