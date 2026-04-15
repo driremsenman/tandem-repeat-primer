@@ -3,4 +3,3 @@ __pycache__/
 .DS_Store
 !demo_output/*.csv
 !demo_output/*.xlsx
-!demo_output/*.txt
