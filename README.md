@@ -5,7 +5,6 @@
 [![Python](https://img.shields.io/badge/Python-3.8+-3776AB?logo=python)](https://python.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-f5c542)](LICENSE)
 
-Developed by **[Dr. Irem Senman](https://github.com/driremsenman)** — Freelance Bioinformatics Consultant
 
 ---
 
@@ -119,8 +118,8 @@ Markers labelled "Good" have: ≥4 copies, 2–6 bp motif, ≥50 bp flanking on 
 
 ## Contact
 
-📧 iremsenman@gmail.com
-🔗 [GitHub](https://github.com/driremsenman)
+Email: iremsenman@gmail.com
+[GitHub](https://github.com/driremsenman)
 
 ## License
 
